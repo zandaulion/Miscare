@@ -4,5 +4,5 @@
   "webDir": "dist/android",
   "server": { "androidScheme": "https" },
   "android": { "allowMixedContent": false, "zoomEnabled": true },
-  "plugins": { "CapacitorHttp": { "enabled": false } }
+  "plugins": { "CapacitorHttp": { "enabled": false }, "SystemBars": { "insetsHandling": "css" } }
 }
